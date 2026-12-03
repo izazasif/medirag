@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Vector database (rebuilt by uploading documents from the Admin page)
+chroma_db/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Local / OS
+.env
+.DS_Store
+Thumbs.db
+
+# Editor settings (machine-specific interpreter path)
+.vscode/
