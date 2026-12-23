@@ -18,3 +18,7 @@ Thumbs.db
 
 # Editor settings (machine-specific interpreter path)
 .vscode/
+
+# Users, sessions and chat history
+medirag.db
+uploads/
